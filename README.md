@@ -11,23 +11,9 @@ A JARVIS-inspired AI voice assistant with a holographic GUI, powered by Claude a
 
 ## Demo
 
-```
-┌──────────────────────────────────┬──────────────────────────┐
-│                                  │   CONVERSATION LOG       │
-│        ┌──────────────┐          │                          │
-│        │  ╔══════╗    │          │   You                    │
-│        │  ║ ●  ● ║    │          │   What's the weather     │
-│        │  ║  ──  ║    │          │   in New York today?     │
-│        │  ╚══════╝    │          │                          │
-│        └──────────────┘          │   NOVA                   │
-│                                  │   It's currently 72°F    │
-│         N  O  V  A               │   and partly cloudy in   │
-│  NEURAL OPERATION & VOICE ASST.  │   Manhattan...           │
-│                                  │                          │
-│     ◉  LISTENING                 │  ┌──────────────────┐    │
-│                                  │  │   ◉  SPEAK       │    │
-└──────────────────────────────────┴──────────────────────────┘
-```
+![NOVA's holographic interface — animated reactor core with live CPU/NET/MEM and API/STT/TTS telemetry gauges, and a conversation log panel](images/nova-interface.png)
+
+The interface features an animated reactor-core visualization, live system and pipeline telemetry (CPU / network / memory and API / speech-to-text / text-to-speech status), a real-time conversation log, and hands-free wake-word activation.
 
 ---
 
