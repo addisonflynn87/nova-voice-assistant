@@ -1,0 +1,25 @@
+# Secrets — NEVER commit
+.env
+dist/.env
+*.env
+!.env.example
+
+# Build artifacts
+build/
+dist/
+*.exe
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Logs
+Logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
